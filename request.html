@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Montserrat:wght@700;400&display=swap" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="Ass/style.css">
+    <meta name="robots" content="noindex">
+</head>
+<body class="request-page">
+<header class="header">
+    <div class="container">
+        <div class="header__inner">
+            <div class="header__logo">
+                <a href="index.html"><img src="Ass/png/LOGO.png" alt="STUDIO Logo"></a>
+            </div>
+            <nav class="nav">
+                <a class="nav__link" href="about.html">про нас</a>
+                <a class="nav__link" href="#contacts">контакти</a>
+                <a class="nav__link1" href="request.html">Залишити заявку</a>
+            </nav>
+        </div>
+    </div>
+</header>
+<main class="main-layout">
+    <div class="container">
+        <section class="hero-section">
+            <div class="hero-content">
+                <div class="hero-image-wrapper">
+                    <img src="Ass/png/example.png" class="hero-image" alt="Studio showcase" />
+                </div>
+                <div class="hero-text">
+                    <h1 class="hero-heading">
+                        Ми створимо сучасний та<br>
+                        ефективний сайт для<br>
+                        вашого бізнесу — від<br>
+                        ідеї до запуску
+                    </h1>
+                </div>
+            </div>
+        </section>
+        <section class="contact-section">
+            <form id="contactForm" class="contact-form" novalidate>
+                <div class="input-wrapper">
+                    <div class="input-container">
+                        <label for="email" class="sr-only">Ваш Email</label>
+                        <input id="email" type="email" placeholder="Ваш Email" class="email-input" required />
+                    </div>
+                    <p id="email-error" class="error-message" role="alert"></p>
+                </div>
+                <button type="submit" class="submit-button">
+                    <span id="button-text">Залишити заявку</span>
+                </button>
+            </form>
+        </section>
+        <div id="toast" class="toast">
+            <span id="toast-message"></span>
+        </div>
+    </div>
+</main>
+<footer class="footer">
+    <div class="container footer__inner">
+
+        <div id="contacts" class="footer__contacts">
+            <h3 class="footer__title">Контакти</h3>
+            <p>📍 Черкаси, Україна</p>
+            <p>📞 +38 (068) 123-45-67</p>
+            <p>✉️ info@company.com</p>
+        </div>
+
+        <div class="footer__socials">
+            <h3 class="footer__title">Ми в соцмережах</h3>
+            <a href="#">🌐 Facebook</a>
+            <a href="#">📸 Instagram</a>
+            <a href="#">💼 LinkedIn</a>
+        </div>
+    </div>
+
+    <div class="footer__bottom">
+        <p>© 2025 Company. Всі права захищені.</p>
+    </div>
+</footer>
+
+<script src="Ass/script.js"></script>
+</body>
+</html>
